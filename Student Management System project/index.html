@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+
+        <div class="logo">
+            <div class="logo-icon">🎓</div>
+
+            <div>
+                <h1>CampusConnect</h1>
+                <p>Student Portal</p>
+            </div>
+        </div>
+
+        <div class="header-right">
+
+            <button class="notification-icon" id="notificationBtn">
+                🔔
+            </button>
+
+            <div class="header-profile">
+                <div class="avatar">S</div>
+
+                <div>
+                    <h3>Student Name</h3>
+                    <p>B.Tech Student</p>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <p class="menu-heading">MAIN MENU</p>
+
+            <a href="#dashboard" class="menu-item active">
+                <span>🏠</span> Dashboard
+            </a>
+
+            <a href="#timetable" class="menu-item">
+                <span>📅</span> Timetable
+            </a>
+
+            <a href="#notices" class="menu-item">
+                <span>🔔</span> Notifications
+                <span class="badge">3</span>
+            </a>
+
+            <a href="#profile" class="menu-item">
+                <span>👤</span> My Profile
+            </a>
+
+
+            <p class="menu-heading academic-heading">ACADEMICS</p>
+
+            <a href="#lectures" class="menu-item">
+                <span>📚</span> Today's Lectures
+            </a>
+
+            <a href="#placement" class="menu-item">
+                <span>💼</span> Placements
+            </a>
+
+            <a href="#faculty" class="menu-item">
+                <span>👨‍🏫</span> Faculty
+            </a>
+
+            <a href="#library" class="menu-item">
+                <span>📖</span> Library
+            </a>
+
+            <a href="#documents" class="menu-item">
+                <span>📄</span> Documents
+            </a>
+
+            <a href="#idcard" class="menu-item">
+                <span>🪪</span> Student ID Card
+            </a>
+
+
+            <div class="sidebar-footer">
+                <p>CampusConnect</p>
+                <small>Learning made simple</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="dashboard">
+
+
+            <!-- WELCOME BANNER -->
+            <section class="welcome-banner">
+
+                <div>
+                    <p class="welcome-label">STUDENT DASHBOARD</p>
+
+                    <h2>Welcome Back, Student!</h2>
+
+                    <p>Here is your academic overview for today.</p>
+                </div>
+
+                <div class="welcome-icon">🎓</div>
+
+            </section>
+
+
+            <!-- STATISTICS CARDS -->
+            <section class="stats-grid">
+
+                <div class="stat-card attendance-card">
+
+                    <div class="stat-top">
+                        <span>Attendance</span>
+                        <span class="stat-icon">📊</span>
+                    </div>
+
+                    <h2>85%</h2>
+                    <p>Overall attendance</p>
+
+                </div>
+
+
+                <div class="stat-card backlog-card">
+
+                    <div class="stat-top">
+                        <span>Backlogs</span>
+                        <span class="stat-icon">📘</span>
+                    </div>
+
+                    <h2>02</h2>
+                    <p>Subjects to clear</p>
+
+                </div>
+
+
+                <div class="stat-card lecture-card">
+
+                    <div class="stat-top">
+                        <span>Lectures Today</span>
+                        <span class="stat-icon">📝</span>
+                    </div>
+
+                    <h2>05</h2>
+                    <p>Scheduled classes</p>
+
+                </div>
+
+
+                <div class="stat-card result-card">
+
+                    <div class="stat-top">
+                        <span>CGPA</span>
+                        <span class="stat-icon">🏆</span>
+                    </div>
+
+                    <h2>8.4</h2>
+                    <p>Current CGPA</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- TIMETABLE AND NOTIFICATIONS -->
+            <section class="content-grid">
+
+
+                <!-- TIMETABLE -->
+                <div class="panel" id="timetable">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>Class Timetable</h2>
+                            <p>Your weekly class schedule</p>
+                        </div>
+
+                        <span class="heading-icon">📅</span>
+
+                    </div>
+
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Subject</th>
+                                <th>Faculty</th>
+                                <th>Room</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>09:00 AM</td>
+                                <td>Java Programming</td>
+                                <td>Mr. Kumar</td>
+                                <td>201</td>
+                            </tr>
+
+                            <tr>
+                                <td>10:00 AM</td>
+                                <td>Data Structures</td>
+                                <td>Ms. Priya</td>
+                                <td>203</td>
+                            </tr>
+
+                            <tr>
+                                <td>11:00 AM</td>
+                                <td>Database Systems</td>
+                                <td>Mr. Ravi</td>
+                                <td>105</td>
+                            </tr>
+
+                            <tr>
+                                <td>01:00 PM</td>
+                                <td>Computer Networks</td>
+                                <td>Ms. Anu</td>
+                                <td>202</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- NOTIFICATIONS -->
+                <div class="panel" id="notices">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>Recent Notifications</h2>
+                            <p>Latest campus updates</p>
+                        </div>
+
+                        <span class="heading-icon">🔔</span>
+
+                    </div>
+
+
+                    <div class="notice">
+
+                        <span class="notice-dot blue-dot"></span>
+
+                        <div>
+                            <h4>Assignment Submission</h4>
+                            <p>Submit your Java assignment before Friday.</p>
+                            <small>Today</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="notice">
+
+                        <span class="notice-dot green-dot"></span>
+
+                        <div>
+                            <h4>Sports Registration</h4>
+                            <p>Registration is open for annual sports.</p>
+                            <small>Yesterday</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="notice">
+
+                        <span class="notice-dot orange-dot"></span>
+
+                        <div>
+                            <h4>Exam Schedule</h4>
+                            <p>Internal examination timetable is available.</p>
+                            <small>2 days ago</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROFILE AND LECTURES -->
+            <section class="content-grid">
+
+
+                <!-- STUDENT PROFILE -->
+                <div class="panel" id="profile">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>Student Profile</h2>
+                            <p>Your personal details</p>
+                        </div>
+
+                        <span class="heading-icon">👤</span>
+
+                    </div>
+
+
+                    <div class="profile-details">
+
+                        <div class="profile-avatar">S</div>
+
+                        <div>
+                            <h3>Student Name</h3>
+                            <p>B.Tech - Computer Science</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-row">
+                        <span>Student ID</span>
+                        <strong>STU2026001</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Year</span>
+                        <strong>2nd Year</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Semester</span>
+                        <strong>4th Semester</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Status</span>
+                        <strong class="status">Active</strong>
+                    </div>
+
+                </div>
+
+
+                <!-- TODAY'S LECTURES -->
+                <div class="panel" id="lectures">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>Today's Lectures</h2>
+                            <p>Your classes for today</p>
+                        </div>
+
+                        <span class="heading-icon">📚</span>
+
+                    </div>
+
+
+                    <div class="lecture-item">
+
+                        <div class="lecture-time">09:00 AM</div>
+
+                        <div>
+                            <h4>Java Programming</h4>
+                            <p>Room 201 - Mr. Kumar</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="lecture-item">
+
+                        <div class="lecture-time">10:00 AM</div>
+
+                        <div>
+                            <h4>Data Structures</h4>
+                            <p>Room 203 - Ms. Priya</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="lecture-item">
+
+                        <div class="lecture-time">11:00 AM</div>
+
+                        <div>
+                            <h4>Database Systems</h4>
+                            <p>Room 105 - Mr. Ravi</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CAMPUS SERVICES -->
+            <section class="panel services-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Campus Services</h2>
+                        <p>Useful student facilities</p>
+                    </div>
+
+                    <span class="heading-icon">🏫</span>
+
+                </div>
+
+
+                <div class="services-grid">
+
+                    <div class="service-item">
+                        <span>🚌</span>
+                        <h3>Transport</h3>
+                        <p>Bus and route details</p>
+                    </div>
+
+                    <div class="service-item">
+                        <span>🍽️</span>
+                        <h3>Cafeteria</h3>
+                        <p>Campus food services</p>
+                    </div>
+
+                    <div class="service-item">
+                        <span>🏥</span>
+                        <h3>Health Centre</h3>
+                        <p>Student health support</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PLACEMENTS -->
+            <section class="panel" id="placement">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Placement Updates</h2>
+                        <p>Career opportunities</p>
+                    </div>
+
+                    <span class="heading-icon">💼</span>
+
+                </div>
+
+
+                <div class="placement-banner">
+
+                    <h3>Prepare for Your Future!</h3>
+
+                    <p>
+                        Placement training includes aptitude,
+                        communication skills, coding practice
+                        and interview preparation.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FACULTY -->
+            <section class="panel" id="faculty">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Faculty Information</h2>
+                        <p>Meet your department faculty</p>
+                    </div>
+
+                    <span class="heading-icon">👨‍🏫</span>
+
+                </div>
+
+
+                <div class="faculty-grid">
+
+                    <div class="faculty-card">
+                        <span>👨‍🏫</span>
+                        <h3>Mr. Kumar</h3>
+                        <p>Java Programming</p>
+                    </div>
+
+                    <div class="faculty-card">
+                        <span>👩‍🏫</span>
+                        <h3>Ms. Priya</h3>
+                        <p>Data Structures</p>
+                    </div>
+
+                    <div class="faculty-card">
+                        <span>👨‍🏫</span>
+                        <h3>Mr. Ravi</h3>
+                        <p>Database Systems</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- LIBRARY -->
+            <section class="panel" id="library">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Library</h2>
+                        <p>Access learning resources</p>
+                    </div>
+
+                    <span class="heading-icon">📖</span>
+
+                </div>
+
+
+                <div class="library-box">
+
+                    <span>📚</span>
+
+                    <div>
+                        <h3>Digital Library</h3>
+
+                        <p>
+                            Find textbooks, reference materials
+                            and study resources through the college library.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DOCUMENT UPLOAD -->
+            <section class="panel" id="documents">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Document Upload</h2>
+                        <p>Submit your student documents</p>
+                    </div>
+
+                    <span class="heading-icon">📄</span>
+
+                </div>
+
+
+                <form class="document-form" id="documentForm">
+
+                    <label for="studentName">Student Name</label>
+
+                    <label for="documentType">Document Type</label>
+
+
+                    <input type="text"
+                        id="studentName"
+                        placeholder="Enter your name"
+                        required>
+
+
+                    <select id="documentType" required>
+
+                        <option value="">Select Document</option>
+
+                        <option>Bonafide Certificate</option>
+
+                        <option>Marksheet</option>
+
+                        <option>ID Proof</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+
+                    <label for="documentFile">Choose File</label>
+
+                    <span></span>
+
+
+                    <input type="file" id="documentFile" required>
+
+
+                    <button type="submit">Submit Document</button>
+
+                </form>
+
+                <p id="formMessage"></p>
+
+            </section>
+
+
+            <!-- STUDENT ID CARD -->
+            <section class="panel" id="idcard">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Student ID Card</h2>
+                        <p>Your campus identity card</p>
+                    </div>
+
+                    <span class="heading-icon">🪪</span>
+
+                </div>
+
+
+                <div class="id-card-design">
+
+                    <div class="id-card-header">
+
+                        <span>🎓</span>
+
+                        <div>
+                            <h3>ABC ENGINEERING COLLEGE</h3>
+                            <p>STUDENT IDENTITY CARD</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="id-card-body">
+
+                        <div class="id-avatar">S</div>
+
+                        <div class="id-details">
+
+                            <h2>Student Name</h2>
+
+                            <p><strong>ID:</strong> STU2026001</p>
+
+                            <p><strong>Course:</strong> B.Tech CSE</p>
+
+                            <p><strong>Year:</strong> 2nd Year</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="id-card-footer">
+                        STUDENT
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="footer">
+
+                <p>CampusConnect - Student Dashboard</p>
+
+                <small>© 2026 CampusConnect. All rights reserved.</small>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
